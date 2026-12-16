@@ -1,0 +1,9 @@
+﻿numpy
+pandas
+scikit-learn
+biopython
+matplotlib
+plotly
+streamlit
+shap
+joblib
